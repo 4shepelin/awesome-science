@@ -45,6 +45,7 @@ Inspired by [awesome-lists](https://github.com/topics/awesome-lists).
 - [PhysicsOverflow](https://physicsoverflow.org/) - Q&A system for physics.
 - [Scimago Journal & Country Rank](https://www.scimagojr.com/) - Journal and country rankings.
 - [FactCrumbs](https://factcrumbs.com/) - Sourced science and trivia explainers for general readers.
+- [I'm Nene](https://nene.im/random-facts) - Free fact-checked science & astronomy Q&A explorer with 5-year-old and 10+ layers plus HTML5 labs.
 
 ## Archives
 
