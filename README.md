@@ -45,6 +45,7 @@ Inspired by [awesome-lists](https://github.com/topics/awesome-lists).
 - [PhysicsOverflow](https://physicsoverflow.org/) - Q&A system for physics.
 - [Scimago Journal & Country Rank](https://www.scimagojr.com/) - Journal and country rankings.
 - [FactCrumbs](https://factcrumbs.com/) - Sourced science and trivia explainers for general readers.
+- [Health Vietnam](https://healthvietnam.com/) - Open multilingual biomedical reference directory, 60 clinical calculators, 52 health quizzes, public methodology centers, 5 Agent Skills, and a zero-auth 12-tool Remote MCP server for educational and research use (**CC BY 4.0**).
 
 ## Archives
 
