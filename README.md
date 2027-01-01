@@ -367,6 +367,7 @@ Inspired by [awesome-lists](https://github.com/topics/awesome-lists).
     - [LyX](https://www.lyx.org/) - A document processor that encourages an approach to writing based on the structure of your documents (WYSIWYM) and not simply their appearance (WYSIWYG) (**Open Source**).
     - [MathType](http://www.wiris.com/en/mathtype) - A powerful interactive equation editor (**EULA / Commercial**).
     - [Microsoft Word](https://www.microsoft.com/ru-ru/microsoft-365/word) - WYSWYG text processor (**EULA / Commercial**).
+    - [mituan Manuscript Tracker](https://github.com/mituan-ai/manuscript-tracker) - Chrome and Edge extension that notifies authors when a journal submission changes status (**PolyForm Strict 1.0.0 / Free for noncommercial research**).
     - [ONLYOFFICE](https://www.onlyoffice.com/) - Office almost fully compatible with *Microsoft Office* (**Open Source**).
     - [OpenOffice Writer](http://www.openoffice.org/) - WYSWYG text processor (**Open Source**).
         - [OpenOffice Math](http://www.openoffice.org/) - A tool for creating and editing mathematical formulae (**Open Source**).
